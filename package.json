@@ -20,7 +20,7 @@
 		"@lucide/svelte": "^1.77.0",
 		"@sveltejs/adapter-cloudflare": "^9.0.0",
 		"@sveltejs/kit": "^3.4.0",
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/eslint": "^9.6.1",
 		"bits-ui": "^2.21.0",
